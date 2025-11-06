@@ -1,0 +1,1 @@
+Ce dossier contient l'ancien movies dataset archivé lors de la refonte du dataset Sentinel. Les fichiers originaux ont été déplacés ici pour référence et ne sont plus utilisés dans la nouvelle version du dataset.
