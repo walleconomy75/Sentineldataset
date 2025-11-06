@@ -1,0 +1,482 @@
+id,text,label,label_id
+1,J'aimerais obtenir davantage d'informations concernant le contrat.,demande_information,0
+2,Auriez-vous des détails supplémentaires sur la solution, s'il vous plaît ?,demande_information,0
+3,Je voudrais connaître les modalités de facturation pour votre prestation.,demande_information,0
+4,Pourriez-vous m'indiquer vos options disponibles pour l'offre professionnelle ?,demande_information,0
+5,Je souhaiterais en savoir plus sur le fonctionnement de la plateforme.,demande_information,0
+6,J'ai besoin de précisions sur le service proposé.,demande_information,0
+7,Merci de me transmettre la liste des caractéristiques techniques.,demande_information,0
+8,Pouvez-vous détailler vos conditions d'utilisation ?,demande_information,0
+9,J'aimerais connaître le tarif mensuel pour l'entreprise.,demande_information,0
+10,Pourriez-vous préciser la durée de l'engagement nécessaire ?,demande_information,0
+11,Je voudrais savoir si votre solution s'intègre à nos outils existants.,demande_information,0
+12,Pourriez-vous me dire quels sont les prérequis pour installer l'outil ?,demande_information,0
+13,J'ai besoin d'informations sur le support inclus avec le package.,demande_information,0
+14,Quels sont les délais de mise en œuvre pour ce projet ?,demande_information,0
+15,Merci de me détailler vos différentes offres disponibles.,demande_information,0
+16,J'aimerais savoir comment se déroule l'onboarding pour les utilisateurs.,demande_information,0
+17,Pouvez-vous m'indiquer quels sont les délais de réponse du support ?,demande_information,0
+18,J'aimerais avoir un aperçu de la roadmap pour les prochains mois.,demande_information,0
+19,Je souhaite comprendre comment fonctionne la formation pour vos clients.,demande_information,0
+20,Pouvez-vous clarifier les conditions de résiliation anticipée ?,demande_information,0
+21,J'aimerais obtenir un exemple de rapport généré par votre solution.,demande_information,0
+22,Pourriez-vous me fournir plus d'informations sur la sécurité des données ?,demande_information,0
+23,J'aimerais connaître les options de personnalisation disponibles.,demande_information,0
+24,Merci de m'expliquer comment est calculé le tarif final.,demande_information,0
+25,J'ai besoin de savoir combien d'utilisateurs peuvent être inclus.,demande_information,0
+26,Pourriez-vous me dire si votre solution est compatible avec nos API ?,demande_information,0
+27,J'aimerais avoir un retour d'expérience d'un client similaire au nôtre.,demande_information,0
+28,Quel est le niveau de garantie offert par votre service ?,demande_information,0
+29,J'ai besoin de plus de précisions sur vos modalités de paiement.,demande_information,0
+30,Quel est le temps nécessaire pour la prise en main par nos équipes ?,demande_information,0
+31,Pourriez-vous m'indiquer quelles certifications vous possédez ?,demande_information,0
+32,J'aimerais en savoir plus sur votre politique de confidentialité.,demande_information,0
+33,Je souhaite comprendre comment se fait la migration de nos données.,demande_information,0
+34,Quelles sont les étapes clés de votre accompagnement client ?,demande_information,0
+35,J'aimerais avoir des détails sur l'assistance technique proposée.,demande_information,0
+36,Pouvez-vous me fournir des informations sur la disponibilité du service ?,demande_information,0
+37,J'aimerais obtenir la liste des langues prises en charge par votre interface.,demande_information,0
+38,J'aimerais savoir si des mises à jour sont incluses dans le contrat.,demande_information,0
+39,Je souhaite connaître le support proposé lors du déploiement initial.,demande_information,0
+40,Pourriez-vous préciser les délais de réponse en cas de panne ?,demande_information,0
+41,Je souhaite planifier une démonstration la semaine prochaine,prise_rendez_vous,1
+42,Pouvons-nous fixer un rendez-vous téléphonique pour parler du projet ?,prise_rendez_vous,1
+43,J'aimerais convenir d'un créneau pour une présentation de la solution.,prise_rendez_vous,1
+44,Serait-il possible d'organiser une rencontre pour discuter des étapes ?,prise_rendez_vous,1
+45,Pouvez-vous me proposer une date pour une réunion de suivi ?,prise_rendez_vous,1
+46,Je voudrais organiser un appel pour faire le point sur nos besoins.,prise_rendez_vous,1
+47,Pouvons-nous planifier un entretien pour découvrir vos offres ?,prise_rendez_vous,1
+48,Merci de me proposer un créneau pour un échange détaillé.,prise_rendez_vous,1
+49,Je souhaiterais fixer une réunion pour parcourir la proposition.,prise_rendez_vous,1
+50,Pourrions-nous convenir d'une date pour un webinaire personnalisé ?,prise_rendez_vous,1
+51,Je voudrais organiser un rendez-vous pour évaluer la pertinence de l'offre.,prise_rendez_vous,1
+52,Pouvez-vous proposer un créneau dans la semaine pour faire connaissance ?,prise_rendez_vous,1
+53,J'aimerais prendre un rendez-vous afin d'examiner le cahier des charges.,prise_rendez_vous,1
+54,Serait-il possible de caler un appel avant la fin du mois ?,prise_rendez_vous,1
+55,Puis-je avoir un créneau cette semaine pour un appel découverte ?,prise_rendez_vous,1
+56,Je souhaite organiser une réunion avec mes collègues et votre équipe.,prise_rendez_vous,1
+57,Pouvons-nous planifier un rendez-vous afin de finaliser l'accord ?,prise_rendez_vous,1
+58,Je souhaiterais convenir d'un entretien pour aborder mes questions.,prise_rendez_vous,1
+59,J'aimerais fixer un rendez-vous pour comprendre l'intégration technique.,prise_rendez_vous,1
+60,Serait-il possible d'organiser un point de suivi trimestriel ?,prise_rendez_vous,1
+61,Pouvez-vous bloquer un créneau pour une démo approfondie ?,prise_rendez_vous,1
+62,Je demande un rendez-vous afin de valider le calendrier de déploiement.,prise_rendez_vous,1
+63,Pouvons-nous planifier une réunion pour discuter de la feuille de route ?,prise_rendez_vous,1
+64,Je souhaite organiser un échange pour définir nos objectifs.,prise_rendez_vous,1
+65,Serait-il possible de convenir d'une démonstration dans les prochains jours ?,prise_rendez_vous,1
+66,J'aimerais prendre rendez-vous pour parler des modalités de tarification.,prise_rendez_vous,1
+67,Je voudrais fixer un entretien pour discuter de l'accompagnement proposé.,prise_rendez_vous,1
+68,Pouvons-nous prévoir un appel afin de valider l'adéquation du produit ?,prise_rendez_vous,1
+69,Je souhaite convenir d'une date pour une revue technique de l'outil.,prise_rendez_vous,1
+70,Je sollicite un rendez-vous pour clarifier certains points.,prise_rendez_vous,1
+71,Il y a une difficulté avec la plateforme que je voudrais porter à votre attention.,réclamation,2
+72,J'ai repéré un bug récurrent dans votre interface et souhaite le signaler.,réclamation,2
+73,Un de vos services ne fonctionne pas correctement depuis hier.,réclamation,2
+74,Je rencontre un souci avec l'accompagnement et aimerais le signaler.,réclamation,2
+75,Le tableau de bord affiche des erreurs que je souhaite remonter.,réclamation,2
+76,Certains rapports ne se génèrent pas comme prévu.,réclamation,2
+77,Je constate un dysfonctionnement dans l'exportation des données.,réclamation,2
+78,Des lenteurs apparaissent lorsque j'utilise votre solution.,réclamation,2
+79,J'ai remarqué une anomalie lors de l'envoi de notifications.,réclamation,2
+80,La synchronisation avec nos outils internes ne fonctionne plus.,réclamation,2
+81,Les fonctionnalités promises ne semblent pas toutes actives.,réclamation,2
+82,Je reçois des messages d'erreur fréquents lors de l'accès à la plateforme.,réclamation,2
+83,Certains modules se chargent mal et provoquent un blocage.,réclamation,2
+84,L'application se déconnecte intempestivement depuis la dernière mise à jour.,réclamation,2
+85,Je constate une erreur de calcul dans les données affichées.,réclamation,2
+86,Le fichier généré est incomplet par rapport à nos attentes.,réclamation,2
+87,Des interruptions de service impactent notre production.,réclamation,2
+88,Les notifications ne s'envoient pas correctement à nos clients.,réclamation,2
+89,J'ai remarqué un problème d'affichage dans le tableau principal.,réclamation,2
+90,Le chargement des pages est très lent et gênant pour nos équipes.,réclamation,2
+91,Le prix affiché dépasse notre budget annuel prévu.,objection_prix,3
+92,Nous trouvons que la facture est trop élevée par rapport à nos moyens.,objection_prix,3
+93,Le coût indiqué semble exagéré au regard des bénéfices.,objection_prix,3
+94,Le tarif affiché dépasse les limites de notre enveloppe budgétaire.,objection_prix,3
+95,J’estime que votre offre est un peu chère pour nos besoins.,objection_prix,3
+96,Le montant proposé est supérieur à ce que nous avions prévu.,objection_prix,3
+97,Le budget nécessaire dépasse nos possibilités financières actuelles.,objection_prix,3
+98,Le tarif mentionné ne correspond pas à ce que nous avions en tête.,objection_prix,3
+99,Nous trouvons que le coût total est trop important pour cette année.,objection_prix,3
+100,Les prix annoncés semblent excessifs selon notre analyse.,objection_prix,3
+101,Je considère que la proposition est un peu onéreuse pour notre secteur.,objection_prix,3
+102,Le montant de la licence est supérieur à notre capacité.,objection_prix,3
+103,Le prix demandé excède le budget approuvé par la direction.,objection_prix,3
+104,Les coûts estimés ne rentrent pas dans notre plan budgétaire.,objection_prix,3
+105,Nous ne pouvons pas justifier le montant demandé auprès de nos actionnaires.,objection_prix,3
+106,La dépense est trop importante par rapport à nos bénéfices prévus.,objection_prix,3
+107,Nos contraintes financières ne nous permettent pas d'accepter ce tarif.,objection_prix,3
+108,Le prix est au-dessus de ce que nous avons dépensé pour des solutions similaires.,objection_prix,3
+109,Le coût total semble déraisonnable pour la taille de notre entreprise.,objection_prix,3
+110,Les tarifs proposés dépassent nos prévisions financières.,objection_prix,3
+111,J'aimerais en savoir plus sur les possibilités offertes par votre produit.,intérêt_produit,4
+112,Nous sommes intéressés par les fonctionnalités avancées de votre service.,intérêt_produit,4
+113,Je trouve votre solution prometteuse pour optimiser notre activité.,intérêt_produit,4
+114,Nous envisageons d'adopter votre outil pour nos équipes commerciales.,intérêt_produit,4
+115,Votre offre correspond parfaitement à nos objectifs stratégiques.,intérêt_produit,4
+116,J'aime la proposition de valeur que vous mettez en avant.,intérêt_produit,4
+117,Notre entreprise s'intéresse de près à votre technologie.,intérêt_produit,4
+118,Cet outil pourrait clairement améliorer notre efficacité.,intérêt_produit,4
+119,Nous sommes séduits par la simplicité d'utilisation de votre solution.,intérêt_produit,4
+120,J'apprécie les fonctionnalités que vous présentez.,intérêt_produit,4
+121,Nous considérons sérieusement l'intégration de votre service.,intérêt_produit,4
+122,Je vois un réel intérêt à utiliser votre produit dans notre contexte.,intérêt_produit,4
+123,Nous voulons approfondir notre connaissance de votre offre.,intérêt_produit,4
+124,Je suis impressionné par la pertinence des fonctionnalités.,intérêt_produit,4
+125,Nous recherchons justement une solution comme la vôtre.,intérêt_produit,4
+126,Votre plateforme correspond à nos attentes en termes d'innovation.,intérêt_produit,4
+127,Nous pensons que votre produit pourrait répondre à nos besoins futurs.,intérêt_produit,4
+128,J'aimerais explorer les possibilités qu'offre votre service.,intérêt_produit,4
+129,Nous sommes curieux de découvrir les retours d'autres entreprises.,intérêt_produit,4
+130,Je souhaite analyser plus en détail les atouts de votre solution.,intérêt_produit,4
+131,Serait-il possible de revoir le montant global de la proposition ?,négociation,5
+132,Pouvons-nous discuter d'un ajustement de tarif pour votre offre ?,négociation,5
+133,Nous aimerions parler d'une modification des conditions financières.,négociation,5
+134,Pensez-vous qu'il serait envisageable de revoir le coût à la baisse ?,négociation,5
+135,Pouvons-nous envisager une remise pour un engagement plus long ?,négociation,5
+136,J'aimerais négocier le prix proposé afin de respecter nos contraintes.,négociation,5
+137,N'y a-t-il pas moyen d'obtenir de meilleures conditions tarifaires ?,négociation,5
+138,Serait-il possible d'ajuster les modalités de paiement ?,négociation,5
+139,Pouvons-nous réfléchir à un compromis avantageux pour les deux parties ?,négociation,5
+140,J'aimerais obtenir une réduction en échange d'un volume d'achat plus important.,négociation,5
+141,Pensez-vous pouvoir faire un effort sur le tarif final ?,négociation,5
+142,Est-il envisageable d'ajouter des options sans surcoût ?,négociation,5
+143,Pouvons-nous discuter d'une formule personnalisée pour notre entreprise ?,négociation,5
+144,J'aimerais négocier certaines clauses du contrat pour plus de flexibilité.,négociation,5
+145,Nous souhaiterions ajuster le calendrier de paiement proposé.,négociation,5
+146,Serait-il possible d'obtenir une période d'essai plus longue ?,négociation,5
+147,Je voudrais revoir les modalités de renouvellement automatique.,négociation,5
+148,Pouvons-nous trouver un terrain d'entente concernant la facturation ?,négociation,5
+149,J'aimerais négocier un pack sur mesure pour nos besoins spécifiques.,négociation,5
+150,Serait-il envisageable de réévaluer les frais annexes ?,négociation,5
+151,Je vous relance au sujet de la proposition envoyée la semaine dernière.,relance,6
+152,Je souhaitais savoir si vous aviez pris connaissance de notre dernier message.,relance,6
+153,Je reviens vers vous concernant notre demande restée sans réponse.,relance,6
+154,Avez-vous eu le temps de consulter les informations que je vous ai transmises ?,relance,6
+155,Je me permets de suivre l'avancement de notre dossier en cours.,relance,6
+156,J'aimerais savoir si vous avez reçu nos documents complémentaires.,relance,6
+157,Je souhaiterais avoir un retour sur la présentation envoyée récemment.,relance,6
+158,Je me permets de vous rappeler notre conversation d'hier.,relance,6
+159,Pourriez-vous me dire où en est l'examen de notre requête ?,relance,6
+160,J'attends toujours votre retour à propos de l'offre discutée.,relance,6
+161,Je me permets de relancer suite à mon email resté sans réponse.,relance,6
+162,Avez-vous eu l'occasion de réfléchir à notre proposition ?,relance,6
+163,Je voulais m'assurer que mon message précédent ne s'est pas perdu.,relance,6
+164,Je souhaitais vérifier si vous aviez d'autres questions avant de décider.,relance,6
+165,Je me permets de rappeler que notre offre reste valable pour quelques jours.,relance,6
+166,Nous n'avons pas eu de retour depuis notre dernier échange.,relance,6
+167,Avez-vous avancé dans votre décision concernant notre service ?,relance,6
+168,Je reste à votre disposition pour toute précision supplémentaire.,relance,6
+169,Je vous relance pour savoir si une rencontre est possible.,relance,6
+170,N'hésitez pas à me faire un retour sur le devis envoyé.,relance,6
+171,Je confirme la signature du contrat et vous remercie de votre confiance.,clôture_vente,7
+172,Nous acceptons la proposition et sommes prêts à démarrer.,clôture_vente,7
+173,Nous validons votre offre et souhaitons finaliser les détails.,clôture_vente,7
+174,Je suis prêt à signer le contrat tel que proposé.,clôture_vente,7
+175,Nous confirmons notre accord et attendons la suite.,clôture_vente,7
+176,J'accepte les termes et conditions et souhaite officialiser.,clôture_vente,7
+177,Nous sommes d'accord pour procéder à la mise en place.,clôture_vente,7
+178,Nous approuvons la proposition et sommes enthousiastes.,clôture_vente,7
+179,Je confirme notre engagement et la date de démarrage.,clôture_vente,7
+180,Nous sommes prêts à aller de l'avant avec votre solution.,clôture_vente,7
+181,Je valide l'offre et souhaite recevoir la facture.,clôture_vente,7
+182,Nous confirmons le choix et voulons conclure rapidement.,clôture_vente,7
+183,J'approuve la dernière version du contrat pour signature.,clôture_vente,7
+184,Nous décidons d'adopter votre produit et d'avancer.,clôture_vente,7
+185,Je vous informe que nous acceptons l'accord proposé.,clôture_vente,7
+186,Nous sommes prêts à finaliser la vente et commencer.,clôture_vente,7
+187,Je valide la proposition avec enthousiasme.,clôture_vente,7
+188,Nous confirmons la commande et attendons la suite.,clôture_vente,7
+189,Je suis d'accord avec les conditions et souhaite conclure.,clôture_vente,7
+190,Nous choisissons de vous faire confiance pour ce projet.,clôture_vente,7
+191,Votre l'application nous apporte pleine satisfaction.,satisfaction,8
+192,Notre équipe est très contente de vos services.,satisfaction,8
+193,Je suis très satisfait de la qualité de votre offre.,satisfaction,8
+194,Nous avons constaté une nette amélioration grâce à votre solution.,satisfaction,8
+195,L'utilisation de votre produit est très appréciée par nos collaborateurs.,satisfaction,8
+196,Nous sommes heureux de la performance obtenue avec votre service.,satisfaction,8
+197,Je constate une grande satisfaction de la part de nos clients.,satisfaction,8
+198,Notre entreprise est pleinement satisfaite de l'accompagnement.,satisfaction,8
+199,Le produit répond parfaitement à nos attentes.,satisfaction,8
+200,Je suis impressionné par la facilité d'utilisation.,satisfaction,8
+201,Les résultats obtenus nous satisfont complètement.,satisfaction,8
+202,Nous sommes ravis de la collaboration avec votre équipe.,satisfaction,8
+203,Je suis heureux de la réactivité de votre support.,satisfaction,8
+204,Notre expérience avec votre outil est très positive.,satisfaction,8
+205,Je suis satisfait de la rapidité de mise en place.,satisfaction,8
+206,Le service après-vente est excellent et apprécié.,satisfaction,8
+207,Nous sommes satisfaits de la qualité des rapports fournis.,satisfaction,8
+208,Je remarque un gain de temps significatif grâce à votre produit.,satisfaction,8
+209,Nous apprécions la stabilité de votre solution.,satisfaction,8
+210,Je suis très content de la relation commerciale.,satisfaction,8
+211,Un grand merci pour votre soutien relatif à le produit.,remerciement,9
+212,Merci pour votre disponibilité et votre aide.,remerciement,9
+213,Je tiens à vous remercier pour cette collaboration.,remerciement,9
+214,Nous sommes reconnaissants pour votre patience.,remerciement,9
+215,Merci pour votre compréhension face à nos contraintes.,remerciement,9
+216,Nous vous remercions pour votre professionnalisme.,remerciement,9
+217,Je vous remercie pour votre réactivité.,remerciement,9
+218,Je tiens à exprimer notre gratitude pour votre soutien.,remerciement,9
+219,Merci pour votre engagement tout au long du projet.,remerciement,9
+220,Nous apprécions la qualité de votre accompagnement.,remerciement,9
+221,Je vous remercie pour la clarté de vos explications.,remerciement,9
+222,Merci de nous avoir permis de découvrir votre produit.,remerciement,9
+223,Nous vous remercions pour votre implication lors de la formation.,remerciement,9
+224,Je remercie chaleureusement votre équipe pour son écoute.,remerciement,9
+225,Un grand merci pour votre soutien relatif à le partenariat.,remerciement,9
+226,Nous sommes reconnaissants pour vos conseils avisés.,remerciement,9
+227,Je vous suis reconnaissant pour votre flexibilité.,remerciement,9
+228,Merci pour la qualité de votre intervention.,remerciement,9
+229,Nous vous remercions pour vos efforts constants.,remerciement,9
+230,Merci pour l'excellente relation professionnelle.,remerciement,9
+231,Je souhaite mettre fin à notre abonnement à votre service.,désabonnement,10
+232,Nous souhaitons résilier notre contrat actuel.,désabonnement,10
+233,J'aimerais annuler mon abonnement dès la fin de la période.,désabonnement,10
+234,Nous avons décidé de mettre fin à notre souscription.,désabonnement,10
+235,Je vous informe de notre volonté d'annuler le service.,désabonnement,10
+236,Merci de bien vouloir clôturer notre compte.,désabonnement,10
+237,Je souhaite arrêter l'utilisation de votre plateforme.,désabonnement,10
+238,Nous ne souhaitons pas renouveler notre abonnement.,désabonnement,10
+239,J'aimerais résilier le contrat en cours.,désabonnement,10
+240,Je souhaite mettre un terme à notre collaboration.,désabonnement,10
+241,Nous souhaitons interrompre la prestation dès que possible.,désabonnement,10
+242,J'aimerais cesser la facturation pour ce service.,désabonnement,10
+243,Merci d'annuler notre abonnement sans délai.,désabonnement,10
+244,Je souhaite conclure notre partenariat aujourd'hui.,désabonnement,10
+245,Nous avons décidé d'arrêter la solution utilisée.,désabonnement,10
+246,J'aimerais mettre fin au contrat en respectant les conditions.,désabonnement,10
+247,Nous préférons ne pas poursuivre avec votre produit.,désabonnement,10
+248,Je demande la fermeture de notre compte client.,désabonnement,10
+249,Nous allons résilier nos services dès la fin du mois.,désabonnement,10
+250,Je sollicite l'arrêt de notre abonnement actuel.,désabonnement,10
+251,J'ai besoin d'aide pour un problème technique avec le logiciel.,support_technique,11
+252,Je rencontre une erreur qui nécessite l'intervention d'un technicien.,support_technique,11
+253,Pouvez-vous me guider pour résoudre un souci de configuration ?,support_technique,11
+254,Le système refuse de démarrer et j'ai besoin de votre aide.,support_technique,11
+255,Je ne parviens pas à accéder à certaines fonctionnalités.,support_technique,11
+256,Un bug empêche l'enregistrement de nos données.,support_technique,11
+257,Je ne comprends pas comment configurer l'intégration API.,support_technique,11
+258,Le logiciel affiche un message d'erreur et je cherche une solution.,support_technique,11
+259,Je souhaite contacter votre support pour un dysfonctionnement.,support_technique,11
+260,Pouvez-vous m'aider à résoudre un blocage dans l'application ?,support_technique,11
+261,Le téléchargement des documents ne s'effectue pas correctement.,support_technique,11
+262,J'ai besoin d'assistance pour réinitialiser un mot de passe.,support_technique,11
+263,La connexion à la base de données échoue régulièrement.,support_technique,11
+264,Je rencontre des difficultés lors de la synchronisation.,support_technique,11
+265,Le module de reporting ne fonctionne plus comme prévu.,support_technique,11
+266,Je ne parviens pas à mettre à jour l'application.,support_technique,11
+267,Le tableau de bord se fige lorsque je lance une requête.,support_technique,11
+268,Je cherche de l'aide pour corriger un problème récurrent.,support_technique,11
+269,Une fonctionnalité clé est indisponible depuis ce matin.,support_technique,11
+270,Je rencontre une anomalie et souhaite obtenir un dépannage.,support_technique,11
+271,J'aimerais fixer un rendez-vous pour discuter des prochaines étapes,prise_rendez_vous,1
+272,Je veux planifier un entretien pour un suivi régulier,prise_rendez_vous,1
+273,Je souhaite convenir d'un appel afin d'approfondir le sujet,prise_rendez_vous,1
+274,Pouvons-nous programmer une réunion de travail pour la semaine prochaine ?,prise_rendez_vous,1
+275,J'aimerais organiser un entretien pour prévoir un déploiement,prise_rendez_vous,1
+276,Serait-il possible de prévoir une démonstration ce mois-ci ?,prise_rendez_vous,1
+277,Nous souhaiterions convenir d'un créneau pour un atelier pratique,prise_rendez_vous,1
+278,Je souhaite un rendez-vous pour établir un calendrier précis,prise_rendez_vous,1
+279,Pouvez-vous planifier une session de questions-réponses pour nos équipes ?,prise_rendez_vous,1
+280,Je souhaite fixer un rendez-vous afin d'évaluer l'adéquation,prise_rendez_vous,1
+281,Les coûts proposés ne correspondent pas à notre enveloppe budgétaire actuelle.,objection_prix,3
+282,Je trouve vos tarifs un peu élevés pour notre PME.,objection_prix,3
+283,Le montant total dépasse largement notre budget annuel.,objection_prix,3
+284,Le prix annoncé ne rentre pas dans nos prévisions financières.,objection_prix,3
+285,Je pense que l'offre est trop onéreuse pour nos besoins immédiats.,objection_prix,3
+286,Le coût demandé ne peut pas être assumé par notre organisation.,objection_prix,3
+287,Les tarifs proposés excèdent nos capacités financières.,objection_prix,3
+288,N'ayant pas prévu cette dépense, nous trouvons le montant élevé.,objection_prix,3
+289,Le prix annoncé dépasse le budget consacré à ce projet.,objection_prix,3
+290,Notre budget est inférieur aux montants proposés.,objection_prix,3
+291,Nous souhaitons avoir plus de détails sur vos fonctionnalités.,demande_information,0
+292,J'aimerais obtenir un aperçu des services inclus dans l'offre.,demande_information,0
+293,Pouvez-vous me fournir une brochure avec les options disponibles ?,demande_information,0
+294,Je voudrais connaître vos délais de réponse pour le support client.,demande_information,0
+295,Je cherche plus d'informations sur votre modèle tarifaire.,demande_information,0
+296,Pourriez-vous préciser la période d'engagement minimale ?,demande_information,0
+297,Je souhaite en savoir davantage sur la compatibilité de votre solution.,demande_information,0
+298,Nous aimerions comprendre comment se passe l'intégration avec nos outils.,demande_information,0
+299,Pouvez-vous décrire la procédure de mise en œuvre de votre produit ?,demande_information,0
+300,J'aimerais obtenir plus d'informations sur la formation offerte.,demande_information,0
+301,Je tiens à exprimer ma gratitude pour votre efficacité.,remerciement,9
+302,Merci pour votre soutien constant tout au long du projet.,remerciement,9
+303,Nous apprécions énormément votre réactivité.,remerciement,9
+304,Merci pour vos explications claires et précises.,remerciement,9
+305,Je vous remercie de votre écoute et de votre disponibilité.,remerciement,9
+306,Nous sommes reconnaissants pour votre professionnalisme exemplaire.,remerciement,9
+307,Un immense merci pour votre accompagnement personnalisé.,remerciement,9
+308,Merci de nous avoir aidés à atteindre nos objectifs.,remerciement,9
+309,Nous sommes très satisfaits de votre collaboration.,remerciement,9
+310,J'apprécie sincèrement votre dévouement à notre projet.,remerciement,9
+311,Je souhaite annuler notre souscription à votre produit.,désabonnement,10
+312,Nous devons arrêter le service pour raisons internes.,désabonnement,10
+313,J'aimerais cesser notre abonnement sans pénalité.,désabonnement,10
+314,Nous décidons de mettre un terme à notre collaboration.,désabonnement,10
+315,Je vous informe de notre volonté de désactiver notre compte.,désabonnement,10
+316,Merci de procéder à la résiliation immédiate.,désabonnement,10
+317,Nous aimerions clôturer notre abonnement avant la prochaine échéance.,désabonnement,10
+318,Je souhaite interrompre le service à la fin du mois.,désabonnement,10
+319,Nous avons choisi de nous désabonner et d'arrêter les paiements.,désabonnement,10
+320,Je demande la résiliation de notre abonnement actuel.,désabonnement,10
+321,Le support téléphonique ne répond pas et j'ai besoin d'aide.,support_technique,11
+322,J'ai besoin d'assistance pour réactiver certaines fonctionnalités.,support_technique,11
+323,Un message d'erreur s'affiche lors de l'importation de données.,support_technique,11
+324,Je rencontre un problème de connexion au serveur.,support_technique,11
+325,Le système ne reconnaît pas mes identifiants.,support_technique,11
+326,Pouvez-vous m'aider à corriger une erreur de configuration ?,support_technique,11
+327,Le formulaire ne se valide pas malgré tous les champs renseignés.,support_technique,11
+328,J'ai besoin de savoir comment régler un souci de compatibilité.,support_technique,11
+329,Le tableau dynamique reste bloqué en chargement.,support_technique,11
+330,J'ai remarqué des incohérences dans les données affichées.,support_technique,11
+331,Je souhaite nous rencontrer afin de conclure la vente,clôture_vente,7
+332,Nous sommes prêts à signer le contrat ce jour.,clôture_vente,7
+333,J'approuve la proposition et souhaite lancer la collaboration.,clôture_vente,7
+334,Nous confirmons la commande et demandons la suite.,clôture_vente,7
+335,Je suis impatient de finaliser notre accord.,clôture_vente,7
+336,Nous validons la vente et demandons les prochaines étapes.,clôture_vente,7
+337,Je confirme que l'offre est acceptée et signée.,clôture_vente,7
+338,Nous avons décidé de retenir votre solution et de démarrer.,clôture_vente,7
+339,Je vous informe que nous avons signé la proposition.,clôture_vente,7
+340,Notre entreprise accepte officiellement votre offre.,clôture_vente,7
+341,Je suis très content du service reçu, merci.,satisfaction,8
+342,Nous sommes satisfaits des résultats obtenus grâce à votre solution.,satisfaction,8
+343,Je tiens à vous féliciter pour la qualité de votre produit.,satisfaction,8
+344,Votre l'application nous apporte pleine satisfaction.,satisfaction,8
+345,Nous sommes ravis de la façon dont fonctionne le service.,satisfaction,8
+346,Je suis satisfait de l'efficacité de votre équipe.,satisfaction,8
+347,Notre entreprise a constaté une vraie amélioration.,satisfaction,8
+348,Nous apprécions la simplicité et l'ergonomie de l'outil.,satisfaction,8
+349,J'aime beaucoup la réactivité de votre support.,satisfaction,8
+350,Nous sommes heureux de collaborer avec vous.,satisfaction,8
+351,Notre budget ne nous permet pas de payer le montant proposé.,objection_prix,3
+352,Je trouve le prix un peu trop élevé pour notre entreprise.,objection_prix,3
+353,Nous ne pouvons pas accepter ce coût pour l'instant.,objection_prix,3
+354,Le tarif dépasse la limite que nous avons fixée.,objection_prix,3
+355,Je pense que le prix doit être revu à la baisse.,objection_prix,3
+356,Le coût total est trop important pour nous.,objection_prix,3
+357,Nous ne pouvons pas nous permettre ce montant actuellement.,objection_prix,3
+358,Le montant indiqué excède notre budget prévu.,objection_prix,3
+359,Nous estimons que le prix est trop élevé par rapport à la valeur.,objection_prix,3
+360,Le tarif ne correspond pas à notre capacité d'investissement.,objection_prix,3
+361,Je souhaite planifier une discussion de suivi le mois prochain,prise_rendez_vous,1
+362,Puis-je fixer un rendez-vous pour revoir la proposition ?,prise_rendez_vous,1
+363,Pouvons-nous programmer un rendez-vous pour finaliser la vente ?,prise_rendez_vous,1
+364,J'aimerais caler une réunion pour faire le point.,prise_rendez_vous,1
+365,Pourrions-nous convenir d'une rencontre la semaine prochaine ?,prise_rendez_vous,1
+366,Je souhaiterais organiser un appel pour aborder la négociation.,prise_rendez_vous,1
+367,Pouvons-nous planifier un entretien dédié à la formation ?,prise_rendez_vous,1
+368,Je voudrais fixer un rendez-vous pour traiter vos questions.,prise_rendez_vous,1
+369,Pouvons-nous convenir d'un créneau pour un retour d'expérience ?,prise_rendez_vous,1
+370,J'aimerais planifier un rendez-vous de revue finale.,prise_rendez_vous,1
+371,Je souhaite vous relancer concernant l'email envoyé,relance,6
+372,Nous attendons toujours votre retour suite à notre proposition,relance,6
+373,Je me permets de rappeler notre conversation de la semaine dernière,relance,6
+374,Pourriez-vous me répondre concernant notre offre en attente ?,relance,6
+375,J'aimerais savoir si vous avez des questions supplémentaires,relance,6
+376,Je vous relance pour obtenir un retour sur la démonstration,relance,6
+377,Je voulais m'assurer que vous avez bien reçu nos documents,relance,6
+378,Je me permets de relancer car nous n'avons pas de nouvelles,relance,6
+379,Pouvez-vous me dire si vous êtes toujours intéressé par le projet ?,relance,6
+380,J'aimerais avoir votre avis sur la proposition envoyée,relance,6
+381,Je souhaite mettre un terme à notre abonnement pour des raisons stratégiques.,désabonnement,10
+382,Nous avons décidé d'arrêter d'utiliser vos services à partir de la prochaine échéance.,désabonnement,10
+383,J'aimerais que notre souscription soit résiliée dès que possible.,désabonnement,10
+384,Nous prévoyons de cesser l'utilisation de votre solution avant l'année prochaine.,désabonnement,10
+385,Je vous demande de mettre fin à notre contrat actuel.,désabonnement,10
+386,Merci de clôturer notre compte client dans les plus brefs délais.,désabonnement,10
+387,Nous souhaitons résilier notre accord et cesser tout paiement.,désabonnement,10
+388,Je souhaite mettre fin au service pour des raisons budgétaires.,désabonnement,10
+389,Nous avons décidé de ne pas poursuivre le partenariat.,désabonnement,10
+390,Je demande l'arrêt immédiat de la facturation.,désabonnement,10
+391,Je remercie votre équipe pour son soutien précieux.,remerciement,9
+392,Merci pour votre professionnalisme constant.,remerciement,9
+393,Nous vous remercions pour votre patience.,remerciement,9
+394,Je vous remercie pour votre accompagnement rigoureux.,remerciement,9
+395,Merci pour votre aide précieuse lors du déploiement.,remerciement,9
+396,Nous apprécions votre présence à chaque étape.,remerciement,9
+397,Je vous remercie pour votre diligence.,remerciement,9
+398,Merci infiniment pour votre soutien.,remerciement,9
+399,Nous vous remercions pour la qualité de vos interventions.,remerciement,9
+400,J'apprécie votre disponibilité à chaque demande.,remerciement,9
+401,Les performances de votre produit sont impressionnantes.,satisfaction,8
+402,Nous sommes très satisfaits de la simplicité de votre interface.,satisfaction,8
+403,J'apprécie la robustesse de votre solution.,satisfaction,8
+404,Notre équipe est extrêmement satisfaite des résultats.,satisfaction,8
+405,Je suis ravi de la manière dont votre service a répondu à nos attentes.,satisfaction,8
+406,Nous sommes heureux de la fiabilité de votre système.,satisfaction,8
+407,Je trouve votre solution intuitive et efficace.,satisfaction,8
+408,Nous sommes satisfaits des avantages fournis.,satisfaction,8
+409,Je suis impressionné par la qualité du service client.,satisfaction,8
+410,Nous apprécions la rapidité des mises à jour.,satisfaction,8
+411,Je souhaite obtenir plus d'informations techniques sur votre produit.,demande_information,0
+412,Pourriez-vous préciser vos conditions d'engagement et de renouvellement ?,demande_information,0
+413,J'aimerais comprendre comment fonctionne la tarification mensuelle.,demande_information,0
+414,J'ai besoin de précisions sur la disponibilité du support.,demande_information,0
+415,Je souhaite connaître les exigences système pour utiliser votre logiciel.,demande_information,0
+416,Nous aimerions savoir si vous proposez une version d'essai.,demande_information,0
+417,J'aimerais avoir un exemple de cas d'usage client.,demande_information,0
+418,Pouvez-vous clarifier les options de personnalisation disponibles ?,demande_information,0
+419,J'aimerais en savoir plus sur la structure des frais additionnels.,demande_information,0
+420,Nous souhaitons comprendre l'impact sur nos processus actuels.,demande_information,0
+421,Je souhaite obtenir de l'aide pour résoudre une panne, support_technique,11
+422,Un message d'erreur apparaît quand je lance une tâche, support_technique,11
+423,Je n'arrive pas à modifier certains paramètres de configuration, support_technique,11
+424,Le module d'importation bloque sans raison apparente, support_technique,11
+425,J'ai besoin d'aide pour comprendre une alerte système, support_technique,11
+426,Un dysfonctionnement survient lors de la sauvegarde, support_technique,11
+427,Je ne parviens pas à accéder à l'historique des actions, support_technique,11
+428,Une erreur inconnue empêche l'envoi de notifications, support_technique,11
+429,Le calcul des indicateurs ne se met pas à jour, support_technique,11
+430,Je rencontre un problème technique concernant la mise à jour, support_technique,11
+431,Je voudrais planifier une démonstration la semaine prochaine, prise_rendez_vous,1
+432,Pouvez vous m’envoyer le détail des tarifs entreprise, demande_information,0
+433,Le prix affiché dépasse notre budget annuel prévu, objection_prix,3
+434,Cet outil pourrait clairement améliorer notre efficacité, intérêt_produit,4
+435,Je souhaiterais négocier le prix proposé afin de respecter nos contraintes, négociation,5
+436,Je vous relance au sujet de la proposition envoyée la semaine dernière, relance,6
+437,Je confirme la signature du contrat et vous remercie de votre confiance, clôture_vente,7
+438,Votre l'application nous apporte pleine satisfaction, satisfaction,8
+439,Un grand merci pour votre soutien relatif à le produit, remerciement,9
+440,Je souhaite mettre fin à notre abonnement pour des raisons stratégiques, désabonnement,10
+441,J'ai besoin d'aide pour un problème technique avec le logiciel, support_technique,11
+442,J'aimerais obtenir davantage d'informations concernant le contrat.,demande_information,0
+443,Auriez-vous des détails supplémentaires sur la solution, s'il vous plaît ?,demande_information,0
+444,Je voudrais connaître les modalités de facturation pour votre prestation.,demande_information,0
+445,Pourriez-vous m'indiquer vos options disponibles pour l'offre professionnelle ?,demande_information,0
+446,Je souhaiterais en savoir plus sur le fonctionnement de la plateforme.,demande_information,0
+447,J'ai besoin de précisions sur le service proposé.,demande_information,0
+448,Merci de me transmettre la liste des caractéristiques techniques.,demande_information,0
+449,Pouvez-vous détailler vos conditions d'utilisation ?,demande_information,0
+450,J'aimerais connaître le tarif mensuel pour l'entreprise.,demande_information,0
+451,Pourriez-vous préciser la durée de l'engagement nécessaire ?,demande_information,0
+452,Je voudrais savoir si votre solution s'intègre à nos outils existants.,demande_information,0
+453,Pourriez-vous me dire quels sont les prérequis pour installer l'outil ?,demande_information,0
+454,J'ai besoin d'informations sur le support inclus avec le package.,demande_information,0
+455,Quels sont les délais de mise en œuvre pour ce projet ?,demande_information,0
+456,Merci de me détailler vos différentes offres disponibles.,demande_information,0
+457,J'aimerais savoir comment se déroule l'onboarding pour les utilisateurs.,demande_information,0
+458,Pouvez-vous m'indiquer quels sont les délais de réponse du support ?,demande_information,0
+459,J'aimerais avoir un aperçu de la roadmap pour les prochains mois.,demande_information,0
+460,Je souhaite comprendre comment fonctionne la formation pour vos clients.,demande_information,0
+461,Pouvez-vous clarifier les conditions de résiliation anticipée ?,demande_information,0
+462,J'aimerais obtenir un exemple de rapport généré par votre solution.,demande_information,0
+463,Pourriez-vous me fournir plus d'informations sur la sécurité des données ?,demande_information,0
+464,J'aimerais connaître les options de personnalisation disponibles.,demande_information,0
+465,Merci de m'expliquer comment est calculé le tarif final.,demande_information,0
+466,J'ai besoin de savoir combien d'utilisateurs peuvent être inclus.,demande_information,0
+467,Pourriez-vous me dire si votre solution est compatible avec nos API ?,demande_information,0
+468,J'aimerais avoir un retour d'expérience d'un client similaire au nôtre.,demande_information,0
+469,Quel est le niveau de garantie offert par votre service ?,demande_information,0
+470,J'ai besoin de plus de précisions sur vos modalités de paiement.,demande_information,0
+471,Quel est le temps nécessaire pour la prise en main par nos équipes ?,demande_information,0
+472,Pourriez-vous m'indiquer quelles certifications vous possédez ?,demande_information,0
+473,J'aimerais en savoir plus sur votre politique de confidentialité.,demande_information,0
+474,Je souhaite comprendre comment se fait la migration de nos données.,demande_information,0
+475,Quelles sont les étapes clés de votre accompagnement client ?,demande_information,0
+476,J'aimerais avoir des détails sur l'assistance technique proposée.,demande_information,0
+477,Pouvez-vous me fournir des informations sur la disponibilité du service ?,demande_information,0
+478,J'aimerais obtenir la liste des langues prises en charge par votre interface.,demande_information,0
+479,J'aimerais savoir si des mises à jour sont incluses dans le contrat.,demande_information,0
+480,Je souhaite connaître le support proposé lors du déploiement initial.,demande_information,0
+481,Pourriez-vous préciser les délais de réponse en cas de panne ?,demande_information,0
